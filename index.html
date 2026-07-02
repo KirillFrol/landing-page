@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Кирилл Фролов — руководитель цифровых проектов</title>
+    <meta
+      name="description"
+      content="Персональный сайт Кирилла Фролова — руководителя цифровых проектов. Опыт, подход к управлению проектами, статьи и контакты."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header__inner">
+        <a class="logo" href="#top" aria-label="Кирилл Фролов">KF</a>
+
+        <nav class="nav" aria-label="Основная навигация">
+          <a href="#about">Обо мне</a>
+          <a href="#experience">Опыт</a>
+          <a href="#approach">Проекты</a>
+          <a href="#articles">Статьи</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+
+        <div class="header__actions">
+          <a class="button button--small" href="#contacts">Связаться <span aria-hidden="true">↗</span></a>
+          <button class="theme-toggle" type="button" aria-label="Включить тёмную тему" aria-pressed="false">
+            <span class="theme-toggle__icon" aria-hidden="true"><img src="assets/icons/sun.png" alt="" /></span>
+            <span class="theme-toggle__icon" aria-hidden="true"><img src="assets/icons/moon.png" alt="" /></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <p class="eyebrow">Привет, я Кирилл</p>
+            <h1>Я руководитель<br />цифровых проектов</h1>
+            <p class="hero__text">
+              Помогаю командам создавать цифровые продукты и достигать результата.
+            </p>
+            <div class="hero__actions">
+              <a class="button" href="#contacts">Связаться со мной <span aria-hidden="true">→</span></a>
+              <button class="button button--secondary js-resume-modal-open" type="button">Запросить резюме</button>
+            </div>
+          </div>
+
+          <div class="hero__photo" aria-label="Фотография Кирилла">
+            <div class="photo-placeholder">Фото</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section companies" aria-labelledby="companies-title">
+        <div class="container">
+          <div class="section-heading section-heading--split">
+            <p class="eyebrow">Опыт</p>
+            <h2 id="companies-title">С кем успел поработать</h2>
+            <p>
+              <span>Каждый проект — новая команда, новые задачи и новый опыт.</span>
+              <span>Именно это сформировало мой подход к управлению проектами.</span>
+            </p>
+          </div>
+
+          <div class="logo-grid" aria-label="Логотипы компаний">
+            <div class="logo-grid__item"><img src="assets/logos/funsun.png" alt="FUN&amp;SUN" /></div>
+            <div class="logo-grid__item"><img class="logo-grid__image--light-dark" src="assets/logos/more-tv.png" alt="more.tv" /></div>
+            <div class="logo-grid__item"><img src="assets/logos/mayak-zhurnal.png" alt="Маяк Журнал" /></div>
+            <div class="logo-grid__item"><img class="logo-grid__image--bright-dark" src="assets/logos/angstrem-mebel.png" alt="Ангстрем мебель" /></div>
+            <div class="logo-grid__item"><img src="assets/logos/tbank.webp" alt="Т-Банк" /></div>
+            <div class="logo-grid__item"><img src="assets/logos/anywayanyday.png" alt="Anywayanyday" /></div>
+            <div class="logo-grid__item"><img class="logo-grid__image--light-dark" src="assets/logos/arxy.png" alt="ARXY" /></div>
+            <div class="logo-grid__item"><img src="assets/logos/sbermegamarket.png" alt="СберМегаМаркет" /></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div class="container">
+          <div class="about__top">
+            <div class="about__content">
+              <p class="eyebrow">Несколько слов</p>
+              <h2 id="about-title">Немного обо мне</h2>
+              <p>
+                Я не пришел в управление проектами с готовыми ответами. Большая часть того, что я умею сегодня, появилась благодаря реальным проектам, ошибкам и постоянному желанию разобраться, как сделать работу команды проще и эффективнее.
+              </p>
+              <p>
+                Каждый новый проект становился возможностью научиться чему-то новому: быстрее принимать решения, слышать людей, выстраивать процессы и находить решения, которые работают не только на бумаге, но и в жизни.
+              </p>
+              <p>
+                Со временем я понял, что мне нравится не просто управлять проектами, а создавать понятную систему, в которой комфортно работать всей команде. Мне интересно объединять людей вокруг общей цели, договариваться между разными сторонами и помогать идеям превращаться в реальные продукты.
+              </p>
+            </div>
+
+            <div class="about__photo">
+              <div class="photo-placeholder photo-placeholder--round">Фото</div>
+            </div>
+          </div>
+
+          <div class="interests" aria-label="Личные интересы">
+            <article class="interest-card">
+              <img class="interest-card__icon" src="assets/icons/ryzhij-kot.png" alt="" />
+              <div class="interest-card__content">
+                <h3>Рыжий кот</h3>
+                <p>Мипо такой же рыжий, как и я, пока я управляю проектами, он квартирой.</p>
+              </div>
+            </article>
+            <article class="interest-card">
+              <img class="interest-card__icon" src="assets/icons/girya.png" alt="" />
+              <div class="interest-card__content">
+                <h3>Спортзал</h3>
+                <p>Дисциплина, фокус и энергия каждый день.</p>
+              </div>
+            </article>
+            <article class="interest-card">
+              <img class="interest-card__icon interest-card__icon--mirrored" src="assets/icons/shlem.png" alt="" />
+              <div class="interest-card__content">
+                <h3>Мотоциклы</h3>
+                <p>Свобода, дорога и новые маршруты.</p>
+              </div>
+            </article>
+            <article class="interest-card">
+              <img class="interest-card__icon" src="assets/icons/konstruktor.png" alt="" />
+              <div class="interest-card__content">
+                <h3>Конструктор</h3>
+                <p>Люблю собирать сложное из деталей.</p>
+              </div>
+            </article>
+            <article class="interest-card">
+              <img class="interest-card__icon" src="assets/icons/sup.png" alt="" />
+              <div class="interest-card__content">
+                <h3>SUP-серфинг</h3>
+                <p>Баланс, природа и перезагрузка.</p>
+              </div>
+            </article>
+            <article class="interest-card">
+              <img class="interest-card__icon interest-card__icon--gamepad" src="assets/icons/gejmpad.png" alt="" />
+              <div class="interest-card__content">
+                <h3>Видеоигры</h3>
+                <p>Лучший способ отдохнуть и переключиться.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section experience" id="experience" aria-labelledby="experience-title">
+        <div class="container experience__inner">
+          <div class="section-heading section-heading--sticky">
+            <p class="eyebrow">Карьера</p>
+            <h2 id="experience-title">Мой путь</h2>
+            <p>
+              Мой профессиональный путь — это опыт в управлении проектами, командами и продуктами в разных сферах и компаниях.
+            </p>
+          </div>
+
+          <div class="experience-archive">
+            <div class="experience-folders" aria-label="Компании">
+              <button class="experience-folder experience-folder--active" type="button" data-experience="rwb" aria-pressed="true"><span class="experience-folder__icon experience-folder__icon--rwb" aria-hidden="true"><img src="assets/experience/rwb.svg" alt="" /></span><span class="experience-folder__name">RWB</span><span class="experience-folder__period">2026 — н.в.</span></button>
+              <button class="experience-folder" type="button" data-experience="severstal" aria-pressed="false"><span class="experience-folder__icon" aria-hidden="true"><img src="assets/experience/severstal.png" alt="" /></span><span class="experience-folder__name">Северсталь</span><span class="experience-folder__period">2025 — 2026</span></button>
+              <button class="experience-folder" type="button" data-experience="merusoft" aria-pressed="false"><span class="experience-folder__icon experience-folder__icon--merusoft" aria-hidden="true"><img src="assets/experience/merusoft.png" alt="" /></span><span class="experience-folder__name">Мерусофт</span><span class="experience-folder__period">2024</span></button>
+              <button class="experience-folder" type="button" data-experience="digitalstrategy" aria-pressed="false"><span class="experience-folder__icon experience-folder__icon--digitalstrategy" aria-hidden="true"><img src="assets/experience/digitalstrategy.svg" alt="" /></span><span class="experience-folder__name">Digital Strategy</span><span class="experience-folder__period">2022 — 2024</span></button>
+              <button class="experience-folder" type="button" data-experience="kite" aria-pressed="false"><span class="experience-folder__icon experience-folder__icon--kite" aria-hidden="true"><img src="assets/experience/kite.jpg" alt="" /></span><span class="experience-folder__name">kite.</span><span class="experience-folder__period">2021 — 2022</span></button>
+              <button class="experience-folder" type="button" data-experience="toproi" aria-pressed="false"><span class="experience-folder__icon experience-folder__icon--toproi" aria-hidden="true"><img src="assets/experience/toproi.svg" alt="" /></span><span class="experience-folder__name">Toproi</span><span class="experience-folder__period">2018 — 2021</span></button>
+              <button class="experience-folder" type="button" data-experience="2gis" aria-pressed="false"><span class="experience-folder__icon experience-folder__icon--2gis" aria-hidden="true"><img src="assets/experience/2gis.svg" alt="" /></span><span class="experience-folder__name">2ГИС</span><span class="experience-folder__period">2017 — 2018</span></button>
+            </div>
+
+            <article class="experience-panel" aria-live="polite">
+              <div class="experience-panel__header">
+                <div class="experience-panel__logo experience-panel__logo--darken"><img src="assets/experience/rwb.svg" alt="RWB" /></div>
+                <div>
+                  <h3 class="experience-panel__company">RWB</h3>
+                  <p class="experience-panel__role">Руководитель проектов</p>
+                </div>
+              </div>
+              <p class="experience-panel__description">Развитие портфеля внутренних цифровых продуктов. Управление тремя проектами с совокупным бюджетом более 55 млн ₽.</p>
+              <div class="experience-panel__meta">
+                <div class="experience-panel__meta-row"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2" /><path d="M8 6V4h8v2M3 11h18" /></svg><div><span>Сфера</span><strong class="experience-panel__sphere">Внутренние цифровые продукты</strong></div></div>
+                <div class="experience-panel__meta-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3" /><path d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12" /></svg><div><span>Направление</span><strong class="experience-panel__direction">Разработка</strong></div></div>
+                <div class="experience-panel__meta-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3" /><circle cx="17" cy="10" r="2" /><path d="M3 19v-2a5 5 0 0 1 10 0v2M14 15a4 4 0 0 1 7 2.5V19" /></svg><div><span>Команда</span><strong class="experience-panel__team">Кросс-функциональная<br />10+ человек</strong></div></div>
+                <div class="experience-panel__meta-row"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2" /><path d="M8 3v4M16 3v4M3 10h18" /></svg><div><span>Период</span><strong class="experience-panel__period">2026 — настоящее время</strong></div></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section approach" id="approach" aria-labelledby="approach-title">
+        <div class="container approach__inner">
+          <div class="section-heading">
+            <p class="eyebrow">Принципы</p>
+            <h2 id="approach-title">Чем я могу быть полезен</h2>
+          </div>
+
+          <div class="principles">
+            <article><span>01</span><div><h3>Хорошие процессы делают людей спокойнее</h3><p>Когда каждый понимает свою роль, работать становится проще.</p></div></article>
+            <article><span>02</span><div><h3>Сильная команда важнее идеального плана</h3><p>Лучшие результаты появляются там, где люди доверяют друг другу.</p></div></article>
+            <article><span>03</span><div><h3>Прозрачность экономит время</h3><p>Чем меньше неопределенности, тем быстрее принимаются решения.</p></div></article>
+            <article><span>04</span><div><h3>Изменения — это нормально</h3><p>Важно не избегать их, а научиться ими управлять.</p></div></article>
+            <article><span>05</span><div><h3>Продукт развивается постоянно</h3><p>Даже хороший продукт всегда можно сделать немного лучше.</p></div></article>
+            <article><span>06</span><div><h3>Простые решения работают дольше</h3><p>Стараюсь не усложнять процессы без реальной необходимости.</p></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section articles" id="articles" aria-labelledby="articles-title">
+        <div class="container articles__inner">
+          <div class="section-heading">
+            <p class="eyebrow">Блог</p>
+            <h2 id="articles-title">А еще я пишу статьи</h2>
+            <p>Делюсь мыслями об управлении проектами, процессах, коммуникации и развитии продуктов.</p>
+          </div>
+
+          <div class="article-list">
+            <a class="article-link" href="https://adpass.ru/kejs-digital-strategy-arxy-razrabotka-sajta-po-maketu/" target="_blank" rel="noreferrer"><span class="article-link__logo"><img src="assets/articles/adpass.svg" alt="AdPass" /></span><div><h3>Кейс ARXY — разработка сайта по макету</h3><p>Управление проектом, работа с ожиданиями клиента, организация процесса разработки.</p></div><span aria-hidden="true">↗</span></a>
+            <a class="article-link" href="https://vc.ru/id537728/1538503-kak-prokontrolirovat-process-razrabotki-saita-pri-rabote-s-podryadchikami" target="_blank" rel="noreferrer"><span class="article-link__logo article-link__logo--vc"><img src="assets/articles/vcru.png" alt="vc.ru" /></span><div><h3>Как проконтролировать процесс разработки сайта при работе с подрядчиками</h3><p>Построение процессов, управление подрядчиками, снижение проектных рисков.</p></div><span aria-hidden="true">↗</span></a>
+            <a class="article-link" href="https://vc.ru/id537728/1539294-na-chem-razrabatyvat-sait-v-zavisimosti-ot-celei-biznesa" target="_blank" rel="noreferrer"><span class="article-link__logo article-link__logo--vc"><img src="assets/articles/vcru.png" alt="vc.ru" /></span><div><h3>На чем разрабатывать сайт в зависимости от целей бизнеса</h3><p>Умение принимать решения, исходя из бизнес-задач, а не только технических предпочтений.</p></div><span aria-hidden="true">↗</span></a>
+            <a class="article-link" href="https://adindex.ru/publication/tools/technologies/2024/04/16/322015.phtml?erid=2Vtzqwk3o2w" target="_blank" rel="noreferrer"><span class="article-link__logo"><img src="assets/articles/adindex.svg" alt="AdIndex" /></span><div><h3>Как управлять проектами в условиях неопределенности</h3><p>Экспертность в цифровой разработке и практический опыт управления проектами.</p></div><span aria-hidden="true">↗</span></a>
+            <a class="article-link" href="https://www.cossa.ru/trends/332011/" target="_blank" rel="noreferrer"><span class="article-link__logo"><img src="assets/articles/cossa.gif" alt="Cossa" /></span><div><h3>Как управлять проектами и не сойти с ума</h3><p>Системный подход к управлению проектами и способность объяснять сложные вещи простым языком.</p></div><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contacts" id="contacts" aria-labelledby="contacts-title">
+        <div class="container contacts__inner">
+          <div class="contacts__content">
+            <p class="eyebrow">На связи</p>
+            <h2 id="contacts-title">Буду рад<br />пообщаться</h2>
+            <p>Если вам кажется, что мы можем быть полезны друг другу — напишите мне любым удобным способом.</p>
+            <button class="button contacts__button js-resume-modal-open" type="button">Запросить резюме <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11" /><path d="m7 10 5 5 5-5" /><path d="M5 20h14" /></svg></button>
+          </div>
+
+          <div class="mipo-card" aria-label="Иллюстрация кота Мипо">
+            <div class="mipo-cat-wrap">
+              <img class="mipo-crayon mipo-crayon--1" src="assets/images/mipo-crayon-1.png" alt="" />
+              <img class="mipo-crayon mipo-crayon--2" src="assets/images/mipo-crayon-2.png" alt="" />
+              <img class="mipo-crayon mipo-crayon--3" src="assets/images/mipo-crayon-3.png" alt="" />
+              <img class="mipo-crayon mipo-crayon--4" src="assets/images/mipo-crayon-4.png" alt="" />
+              <img class="mipo-crayon mipo-crayon--5" src="assets/images/mipo-crayon-5.png" alt="" />
+              <img class="mipo-crayon mipo-crayon--6" src="assets/images/mipo-crayon-6.png" alt="" />
+              <img class="mipo-cat" src="assets/images/mipo.png" alt="" />
+            </div>
+            <div class="contact-links" aria-label="Контакты">
+              <button class="contact-email" type="button" aria-label="Скопировать email">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="6" width="16" height="12" rx="2" /><path d="m4 7 8 6 8-6" /></svg>
+                <span class="contact-email__value">kfv232@*******</span>
+              </button>
+              <a href="https://t.me/kirillfrol" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 3 11.5l7 2.5m11-10-5.8 16-5.2-6m11-10-11 10" /></svg>
+                <span>Telegram</span>
+              </a>
+              <a href="https://max.ru/u/f9LHodD0cOLaOkLpu1-MAfVq7ywOavgiD5I-nsUXKXIDiOVV_0sz1ipF0wY" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 18.5A8 8 0 1 1 12 20H5l1.5-1.5Z" /><path d="M9 12h.01M12 12h.01M15 12h.01" /></svg>
+                <span>MAX</span>
+              </a>
+            </div>
+            <p class="contacts__note">Мипо довольно быстро проверяет всю входящую почту и передает мне</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="resume-modal" hidden>
+      <div class="resume-modal__overlay" data-resume-modal-close></div>
+      <div class="resume-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+        <button class="resume-modal__close" type="button" data-resume-modal-close aria-label="Закрыть поп-ап">×</button>
+
+        <div class="resume-modal__form-view">
+          <h2 id="resume-modal-title">Запросить резюме</h2>
+          <p class="resume-modal__subtitle">Спасибо за интерес к моему опыту. Оставьте несколько данных, и я отправлю актуальную версию резюме на указанную почту.</p>
+
+          <form class="resume-modal__form" novalidate>
+            <div class="resume-modal__field">
+              <label for="resume-name">Имя</label>
+              <input id="resume-name" name="name" type="text" placeholder="Ваше имя" autocomplete="name" required aria-describedby="resume-name-error" />
+              <p class="resume-modal__error" id="resume-name-error" aria-live="polite"></p>
+            </div>
+
+            <div class="resume-modal__field">
+              <label for="resume-company">Компания</label>
+              <input id="resume-company" name="company" type="text" placeholder="Название компании" autocomplete="organization" required aria-describedby="resume-company-error" />
+              <p class="resume-modal__error" id="resume-company-error" aria-live="polite"></p>
+            </div>
+
+            <div class="resume-modal__field">
+              <label for="resume-email">Корпоративная почта</label>
+              <input id="resume-email" name="email" type="email" placeholder="example@company.ru" autocomplete="email" required aria-describedby="resume-email-hint resume-email-error" />
+              <p class="resume-modal__hint" id="resume-email-hint">Важно! резюме отправляется только на корпоративные адреса электронной почты.</p>
+              <p class="resume-modal__error" id="resume-email-error" aria-live="polite"></p>
+            </div>
+
+            <button class="button resume-modal__submit" type="submit">Получить резюме <span aria-hidden="true">→</span></button>
+          </form>
+        </div>
+
+        <div class="resume-modal__success" hidden>
+          <h2 id="resume-modal-success-title">Спасибо!</h2>
+          <p>Запрос получен.</p>
+          <p>Мипо проверит письмо и обязательно передаст его мне.</p>
+          <button class="button" type="button" data-resume-modal-close>Закрыть</button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p><span id="copyright-year">© 2026 Кирилл Фролов</span></p>
+      </div>
+    </footer>
+
+    <div class="email-toast" role="status" aria-live="polite" aria-atomic="true" hidden>
+      <svg class="email-toast__icon" viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="8" y="8" width="11" height="12" rx="2" />
+        <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h2" />
+      </svg>
+      <span>Скопировано</span>
+      <button class="email-toast__close" type="button" aria-label="Закрыть уведомление">×</button>
+    </div>
+
+    <section class="cookie-banner" role="region" aria-label="Настройки cookies" aria-live="polite" hidden>
+      <div class="cookie-banner__message">
+        <span class="cookie-banner__icon" aria-hidden="true">🍪</span>
+        <div>
+          <p>Этот сайт использует cookies.</p>
+          <p>Они помогают сохранить ваши настройки и сделать сайт удобнее.</p>
+        </div>
+      </div>
+      <div class="cookie-banner__actions">
+        <button class="button button--secondary cookie-banner__necessary" type="button">Только необходимое</button>
+        <button class="button cookie-banner__accept" type="button">Принять</button>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
